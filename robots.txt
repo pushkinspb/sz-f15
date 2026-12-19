@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pushkinspb.github.io/sz-f15/sitemap.xml
